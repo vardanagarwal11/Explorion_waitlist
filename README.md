@@ -26,10 +26,6 @@ Start the local development server:
 npm run dev
 ```
 
-### 3. View the Application
-
-Open your browser and navigate to [http://localhost:3000](http://localhost:3000) to see the landing page. The page will auto-update as you edit the files.
-
 ## Project Structure
 
 - `src/app/page.tsx` - The main entry point of the application.
